@@ -31,3 +31,5 @@ Solution 1:
 1. Make a new project in Xcode
 1. Press "Fix Issue". It will regenerate a new certificate.
 1. Try running the patcher again.
+
+#If your error is not listed, [please make a GitHub Issue.](https://github.com/Defying/TweakPatcher/issues)
