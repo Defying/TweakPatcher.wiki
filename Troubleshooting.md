@@ -21,7 +21,7 @@ Example:
 ###Snapchat crashes on launch. 
 Check the crash log. `Settings -> Privacy -> Diagnostics & Usage -> Diagnostic & Usage Data`
 
-#####The "Dyld Error Message" contains "mmap() errno=1"
+####The "Dyld Error Message" contains "mmap() errno=1"
 
 Solution 1:
 
