@@ -14,6 +14,7 @@ Solution 1:
 If the app shows up on your iOS device, try running the patcher again with the same provisioning profile. 
 
 Example:
+
 `./tweakpatcher.sh patch snapplus Snapchat.ipa com.toyopagroup.picaboo-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX` (replace the X's with the UUID that was previously generated)
 
 
