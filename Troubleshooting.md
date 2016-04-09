@@ -1,5 +1,12 @@
 If you're having issues with running the patcher, check `tweakpatcher.log` (in the same directory as the patcher script). Check the last few lines of output.
 
+###Failed to build ios-deploy
+
+This is caused by cURL missing HTTPS/SSL support. To fix this:
+
+1. [Download & Install MacPorts for your OS X version](https://www.macports.org/install.php)
+1. Run `sudo port install curl +ssl` in Terminal
+1. Try running `tweakpatcher.sh` again.
 
 ###Error 0xe8008015: A valid provisioning profile for this executable was not found.
 
@@ -31,5 +38,7 @@ Solution 1:
 1. Make a new project in Xcode
 1. Press "Fix Issue". It will regenerate a new certificate.
 1. Try running the patcher again.
+
+###
 
 #If your error is not listed, [please make a GitHub Issue.](https://github.com/Defying/TweakPatcher/issues)
