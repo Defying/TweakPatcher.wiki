@@ -7,6 +7,17 @@ Solution:
 1. Run `sudo port install curl +ssl` in Terminal
 1. Try running `tweakpatcher.sh` again.
 
+###Failed to sign Snapchat.app with entitlements.xml
+
+Solution:
+
+1. Open "Keychain Access" on your Mac
+1. Select "My Certificates" under "Category"
+1. Delete any certificates beginning with "iPhone Developer"
+1. Make a new project in Xcode
+1. Press "Fix Issue". It will regenerate a new certificate.
+1. Try running the patcher again.
+
 ###Error 0xe8008015: A valid provisioning profile for this executable was not found.
 
 Solution:
