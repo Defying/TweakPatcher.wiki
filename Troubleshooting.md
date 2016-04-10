@@ -42,6 +42,7 @@ Check the crash log. `Settings -> Privacy -> Diagnostics & Usage -> Diagnostic &
 
 Solution:
 
+1. Uninstall the broken Snapchat from your iOS device
 1. Open "Keychain Access" on your Mac
 1. Select "My Certificates" under "Category"
 1. Delete any certificates beginning with "iPhone Developer"
