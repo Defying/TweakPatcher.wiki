@@ -18,7 +18,9 @@ Solution:
 1. Press "Fix Issue". It will regenerate a new certificate.
 1. Try running the patcher again.
 
-###Error 0xe8008015: A valid provisioning profile for this executable was not found.
+
+###Failed to install <_ipa_> to iOS device
+#####Error 0xe8008015: A valid provisioning profile for this executable was not found.
 
 Solution:
 
