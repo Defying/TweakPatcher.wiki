@@ -51,4 +51,4 @@ Solution:
 
 ###
 
-#If your error is not listed, [please make a GitHub Issue.](https://github.com/Defying/TweakPatcher/issues)
+#If your error is not listed, or one of the solutions didn't work, [please make a GitHub Issue.](https://github.com/Defying/TweakPatcher/issues)
