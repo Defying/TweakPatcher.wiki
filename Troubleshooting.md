@@ -16,6 +16,7 @@ Solution:
 1. Delete any certificates beginning with "iPhone Developer"
 1. Make a new project in Xcode
 1. Press "Fix Issue". It will regenerate a new certificate.
+1. Restart Xcode (or your Mac)
 1. Try running the patcher again.
 
 
@@ -50,6 +51,7 @@ Solution:
 1. Delete any certificates beginning with "iPhone Developer"
 1. Make a new project in Xcode
 1. Press "Fix Issue". It will regenerate a new certificate.
+1. Restart Xcode (or your Mac)
 1. Try running the patcher again.
 
 ###
